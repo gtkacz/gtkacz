@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Gabriel Mitelman Tkacz's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 61, Total Commits  (last year) : 11113, Total PRs: 1218, Total Issues: 270, Contributed to (last year): 47</desc>
+        <desc id="descId">Total Stars Earned: 61, Total Commits  (last year) : 11146, Total PRs: 1218, Total Issues: 270, Contributed to (last year): 47</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 42.619398090839375;
+        stroke-dashoffset: 42.61936499731597;
       }
     }
   
